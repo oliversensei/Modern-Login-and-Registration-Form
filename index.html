@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign In / Sign Up</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="icon" 
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233b82f6'/><path d='M70 40 H30 C25 40 21 44 21 49 V71 C21 76 25 80 30 80 H70 C75 80 79 76 79 71 V49 C79 44 75 40 70 40 Z' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/><circle cx='50' cy='60' r='8' fill='%23ffffff'/></svg>" 
+      type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN FORM -->
+    <div class="form-box" id="loginBox">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Sign in to continue</p>
+
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="name@example.com" required>
+          <div class="error" id="loginEmailError"></div>
+        </div>
+
+        <div class="form-group password-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••" required>
+          <button type="button" class="show-password" id="showLoginPass">
+            <i class="fas fa-eye"></i>
+          </button>
+          <div class="error" id="loginPasswordError"></div>
+        </div>
+
+        <button type="submit" class="btn primary">Sign In</button>
+      </form>
+
+      <div class="switch-link">
+        Don't have an account? 
+        <a href="#" id="toRegister">Sign Up</a>
+      </div>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div class="form-box hidden" id="registerBox">
+      <h2>Create Account</h2>
+      <p class="subtitle">Join us today</p>
+
+      <form id="registerForm" class="auth-form">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="regName" placeholder="John Doe" required>
+          <div class="error" id="regNameError"></div>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="regEmail" placeholder="name@example.com" required>
+          <div class="error" id="regEmailError"></div>
+        </div>
+
+        <div class="form-group password-group">
+          <label>Password</label>
+          <input type="password" id="regPassword" placeholder="At least 8 characters" required>
+          <button type="button" class="show-password" id="showRegPass">
+            <i class="fas fa-eye"></i>
+          </button>
+          <div class="error" id="regPasswordError"></div>
+        </div>
+
+        <button type="submit" class="btn primary">Create Account</button>
+      </form>
+
+      <div class="switch-link">
+        Already have an account? 
+        <a href="#" id="toLogin">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
